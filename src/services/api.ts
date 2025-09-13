@@ -3,7 +3,7 @@ import type {Book, Recommendation} from "../types";
 
 //Axios Instance
 const api = axios.create({
-    baseURL: "", //change it to backend later
+    baseURL: "https://bookrecommender-api.onrender.com/api/Recommendation",
 });
 
 export const fetchBooks = async() : Promise<Book[]> => {

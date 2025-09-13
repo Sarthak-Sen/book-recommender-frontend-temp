@@ -1,4 +1,5 @@
 import type { Recommendation } from "../types";
+import './RecommendationList.css';
 
 interface RecommendationListProps {
     recommendations: Recommendation[];

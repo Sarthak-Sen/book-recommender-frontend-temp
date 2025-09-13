@@ -3,6 +3,7 @@ import type { Book } from "./types";
 import { fetchBooks } from "./services/api";
 import SearchBox from "./components/SearchBox";
 import RecommendationForm from "./components/RecommendationForm";
+import "./App.css";
 
 function App() {
     
@@ -14,8 +15,8 @@ function App() {
   }, []);
 
   return(
-    <div>
-       <h1>Book Recommender</h1>
+    <div className="app">
+      <h1 className="app-title">Book Recommendation</h1>
       <SearchBox books={books} onSelectBook={setSelectedBook} />
       <RecommendationForm selectedBook={selectedBook} />
     </div>
